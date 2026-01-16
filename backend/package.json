@@ -1,0 +1,19 @@
+{
+  "name": "rfid-attendance-backend",
+  "version": "1.0.0",
+  "description": "Backend for RFID Attendance Management System",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed": "node scripts/seed.js"
+  },
+  "keywords": ["rfid", "attendance", "firebase"],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "firebase-admin": "^12.0.0"
+  }
+}
